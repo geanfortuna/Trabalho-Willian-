@@ -1,0 +1,78 @@
+body{ 
+    background-color:rgb(20, 20, 20);
+    color:white;
+    font-family: 'segoe UI';
+    margin: 1; 
+    padding: 15px;
+
+}
+#Sessão-Sobre{
+    background-color: rgb(20, 20, 20);;
+    color: rgb(255, 254, 254);
+}
+a{
+    color: white;
+    text-decoration: none;
+
+}
+a:hover{
+    color: blue;
+}
+
+header{ 
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+li{
+    display: inline;
+    margin: 20px;
+}
+
+.imgtopo{ 
+    width: 200px ;
+    height: 60px;
+}
+
+.imgbaixo{
+    width: 200px;
+    height: 75px;
+    
+}
+.tecnologia{
+    width: 10px;
+    height: 5px;    
+}
+.imgsobre{
+    width: 800px;
+    height: 400px;
+}
+input { 
+    border-radius: 15px;
+    border: none;
+    height: 20px;
+    padding: 5px;   
+}
+
+#btn-enviar{
+    width: 100px;
+    height: 30px;
+    background-color: green;
+    font-weight: bold; 
+    color: white;
+
+}
+
+#btn-enviar:hover{
+    cursor: pointer;
+}
