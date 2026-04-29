@@ -1,3 +1,7 @@
+html{
+    scroll-behavior: smooth;
+}
+
 body{ 
     background-color:rgb(20, 20, 20);
     color:white;
@@ -34,6 +38,11 @@ header{
     max-width: 1200px;
     margin: 0 auto;
 }
+
+h2 {
+    font-size: 56px;
+    line-height: 10px;
+}
 li{
     display: inline;
     margin: 20px;
@@ -44,18 +53,36 @@ li{
     height: 60px;
 }
 
+section{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+p{
+    line-height: 20px;
+    max-width: 500px;
+}
+
 .imgbaixo{
     width: 200px;
     height: 75px;
     
 }
-.tecnologia{
-    width: 10px;
-    height: 5px;    
+.imgbody{
+     width: 600px;
+    height: 300px;  
 }
+
 .imgsobre{
-    width: 800px;
-    height: 400px;
+    width: 600px;
+    height: 300px;
+}
+
+.imgcontato{
+     width: 500px;
+    height: 250px;  
 }
 input { 
     border-radius: 15px;
@@ -75,4 +102,29 @@ input {
 
 #btn-enviar:hover{
     cursor: pointer;
+}
+
+footer{
+    background-color: rgb(24, 23, 23);
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+@media (max-width:780px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .imgbody{
+        width: 250px;
+        height: 250px;
+    }
+    
+    .imgtopo{
+        display: none;
+    }
+    
+    }
 }
